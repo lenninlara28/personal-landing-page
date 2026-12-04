@@ -1,0 +1,187 @@
+import type { Translation } from "./es";
+
+const en: Translation = {
+  nav: {
+    about: "About",
+    skills: "Skills",
+    experience: "Experience",
+    projects: "Projects",
+    contact: "Contact",
+  },
+  hero: {
+    badge: "Senior Full Stack Developer · Remote",
+    titlePre: "From architecture to ",
+    titleHighlight: "production deployment.",
+    titlePost: "",
+    desc: "I'm Lennin Lara, a Systems Engineer and full stack developer working with React, Next.js, Node.js and AWS. I build secure, scalable platforms ready for production.",
+    cta: "Let's work together",
+  },
+  about: [
+    {
+      title: "Full Stack",
+      desc: "React, Next.js and TypeScript on the frontend; Node.js, C# / .NET and REST APIs on the backend, with Clean Architecture and SOLID principles.",
+    },
+    {
+      title: "Web3 & Blockchain",
+      desc: "More than 50,000 academic certificates registered on blockchain, with smart contracts, wallets and NFTs on Polygon.",
+    },
+    {
+      title: "Architecture & Cloud",
+      desc: "DevOps and deployments on AWS, with experience in Azure and Google Cloud (GCP).",
+    },
+  ],
+  skills: {
+    titlePre: "Tech ",
+    titleHighlight: "Stack",
+    desc: "The tools I work with across frontend, backend, cloud and Web3.",
+    items: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "AngularJS",
+      "Node.js",
+      "C# / .NET",
+      "Java",
+      "Python",
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "AWS",
+      "Azure",
+      "Google Cloud (GCP)",
+      "Web3 / Blockchain",
+      "Smart Contracts",
+      "Hardhat",
+      "AI & automation",
+      "Testing / QA",
+      "Scrum",
+      "Git / GitHub",
+    ],
+  },
+  experience: {
+    titlePre: "Work ",
+    titleHighlight: "experience",
+    desc: "Experience in contracts for deliveries.",
+    jobs: [
+      {
+        company: "Certika SAS",
+        url: "https://certika.co/",
+        role: "Senior Full Stack Developer",
+        period: "2020 – Present",
+        points: [
+          "Took more than 5 products from start to production: digital certification, blockchain, academic sector and process management.",
+          "The main platform has issued more than 50,000 academic certificates, all registered on blockchain.",
+          "Full stack with React, Next.js and Node.js, plus DevOps on AWS, in a team of 5 developers.",
+        ],
+      },
+      {
+        company: "InfoDesign Colombia",
+        url: "",
+        role: "Senior Frontend Developer · Deliverable-based contract",
+        period: "Jul 2023 – Apr 2026",
+        points: [
+          "Platforms for visualizing large volumes of data from sensors and AI models for Schneider Electric.",
+          "Interactive dashboards and real-time graphs with React, TypeScript, Chart.js and MUI.",
+          "Technical leadership on internal analytics, machine vision and maturity analysis projects.",
+          "Scrum-based work, with deliveries and demos presented in English directly to the client.",
+        ],
+      },
+      {
+        company: "SBXCLOUD",
+        url: "https://sbxcloud.com/",
+        role: "Frontend Developer · Deliverable-based contract",
+        period: "Dec 2024 – Apr 2026",
+        points: [
+          "Frontend for e-commerce platforms, CRMs and corporate systems for international clients.",
+          "Integrations with SAP and artificial intelligence solutions.",
+        ],
+      },
+      {
+        company: "Inversiones Serrano Millan SAS",
+        url: "",
+        role: "Junior Software Developer",
+        period: "2018 – 2020",
+        points: ["Development and maintenance of internal applications."],
+      },
+    ],
+  },
+  projects: {
+    titlePre: "Featured ",
+    titleHighlight: "projects",
+    desc: "What I've built, for whom, and with which technologies.",
+    visit: "Visit site",
+    items: [
+      {
+        name: "Academic certification on blockchain",
+        context: "Certika",
+        url: "https://certika.co/",
+        desc: "Platform that issues and verifies academic certificates registered on blockchain. More than 50,000 certificates issued. Full stack development and AWS deployment.",
+        tags: ["Blockchain", "Smart Contracts", "React", "Node.js", "AWS"],
+      },
+      {
+        name: "Industrial data dashboards",
+        context: "InfoDesign Colombia · Schneider Electric",
+        url: "https://www.se.com/co/es/partners/exchange/",
+        desc: "Web platforms that chart large volumes of data from sensors and AI models, with interactive dashboards and real-time graphs.",
+        tags: ["React", "TypeScript", "Chart.js", "MUI", "Real-time"],
+      },
+      {
+        name: "CryptoCaribe",
+        context: "Web3",
+        url: "https://cryptocaribe.io/",
+        desc: "Platform and infrastructure for Web3 ecosystems and crypto technologies.",
+        tags: ["Web3", "Crypto", "DeFi"],
+      },
+      {
+        name: "E-commerce, CRM and SAP integrations",
+        context: "SBXCLOUD",
+        url: "https://www.ibuyflowers.com/",
+        desc: "Frontend development for e-commerce platforms and corporate systems, with integrations to SAP and artificial intelligence solutions.",
+        tags: ["E-commerce", "CRM", "SAP", "AI"],
+      },
+      {
+        name: "AI training for sales",
+        context: "Applied AI",
+        url: "https://appvitrina.co/",
+        desc: "Development and tuning of artificial intelligence models to optimize sales and prospecting processes.",
+        tags: ["AI", "Machine Learning", "Prompt Engineering"],
+      },
+      {
+        name: "Inventory management system",
+        context: "Personal project",
+        url: "",
+        desc: "Inventory administration, stock control, product movements and real-time reporting.",
+        tags: [".NET", "C#", "SQL Server"],
+      },
+      {
+        name: "Process automation",
+        context: "Automation",
+        url: "",
+        desc: "Automated workflows, scripts and integrations to optimize operational tasks.",
+        tags: ["Workflows", "Integrations", "Scripting"],
+      },
+    ],
+  },
+  talks: {
+    titlePre: "Talks and ",
+    titleHighlight: "events",
+    watch: "Watch on YouTube",
+    blockchainTalk:
+      "How to protect and monetize your work with blockchain (in Spanish)",
+  },
+  contact: {
+    titlePre: "Ready for the next",
+    titleHighlight: "big project?",
+    desc: "Let's talk about how I can help you build exceptional software.",
+    email: "Send Email",
+    github: "View GitHub",
+    footer: "Built with React & Next.js.",
+  },
+  ui: {
+    switchLanguage: "Switch language",
+    toggleTheme: "Toggle theme",
+  },
+};
+
+export default en;

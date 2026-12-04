@@ -1,28 +1,35 @@
-This is a [Next.js](https://nextjs.org) project.
+# Portafolio de Lennin Lara
 
-## Getting Started
+Sitio personal de Lennin Lara, Senior Full Stack Developer.
+Publicado en https://lenninlara28.github.io/personal-landing-page/
 
-First, run the development server:
+## Stack
+
+- Next.js 16 (App Router, exportación estática)
+- React 19 y TypeScript
+- Tailwind CSS 4
+- Framer Motion
+- i18next y react-i18next (español e inglés)
+- Despliegue en GitHub Pages con GitHub Actions
+
+## Desarrollo
 
 ```bash
+npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre http://localhost:3000. Los textos están en `src/i18n/locales/es.ts` y `src/i18n/locales/en.ts`; la estructura de la página, en `src/app/page.tsx`.
 
-You can start editing the page by modifying `src/app/page.tsx`. The page auto-updates as you edit the file.
-
-## Build and Export
-
-This project is configured to export as a static site (HTML/CSS/JS). To build the project:
+## Build
 
 ```bash
 npm run build
 ```
 
-The output will be in the `out` directory, which can be hosted on any static web server (like GitHub Pages).
+El sitio estático queda en `out/`.
 
-## Learn More
+## Contacto
 
-To learn more about Next.js, take a look at the [Next.js Documentation](https://nextjs.org/docs).
-
+- Email: lenninlara28@gmail.com
+- LinkedIn: https://www.linkedin.com/in/lennin-lara-0b205228b/
