@@ -8,9 +8,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Lennin Lara | Full Stack Developer & Senior Frontend",
+  title: "Lennin Lara | Senior Full Stack Developer",
   description:
-    "Portafolio profesional de Lennin Lara, Ingeniero de Sistemas especializado en React, Node.js y soluciones Web3.",
+    "Portafolio de Lennin Lara, Ingeniero de Sistemas y desarrollador full stack con 8 años de experiencia en React, Next.js, Node.js, AWS y Web3.",
   keywords: [
     "Desarrollador Full Stack",
     "Frontend Senior",
@@ -20,9 +20,20 @@ export const metadata: Metadata = {
     "Lennin Lara",
   ],
   authors: [{ name: "Lennin Lara" }],
+  metadataBase: new URL("https://lenninlara28.github.io"),
+  openGraph: {
+    title: "Lennin Lara | Senior Full Stack Developer",
+    description:
+      "8 años llevando productos web y blockchain a producción con React, Next.js, Node.js y AWS.",
+    url: "https://lenninlara28.github.io/personal-landing-page/",
+    siteName: "Lennin Lara",
+    locale: "es_CO",
+    type: "website",
+  },
 };
 
 import { ThemeProvider } from "@/components/theme-provider";
+import { I18nProvider } from "@/components/i18n-provider";
 
 export default function RootLayout({
   children,
@@ -40,7 +51,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          <I18nProvider>{children}</I18nProvider>
         </ThemeProvider>
       </body>
     </html>
